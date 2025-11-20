@@ -1,5 +1,5 @@
 # Each team owns their directory
-/backend/ @wakhungunalianya @tomwakhungu
-/frontend/ @tomnalianya @wakhungunalianya
+/backend/ @tomwakhungu @wakhungunalianya
+/frontend/ @tomnalianya @tomwakhungu
 /.github/workflows/ @tomwakhungu
-* @wakhungunalianya
+* @tomwakhungu
