@@ -2,16 +2,22 @@
 
 A minimal full-stack application for learning GitHub governance, branching models, and code review workflows.
 
+## Team Roles
+
+- **tomwakhungu** (Team Lead/DevOps) - Final approver, controls workflows
+- **wakhungunalianya** (Backend Developer) - Implements backend features
+- **tomnalianya** (Frontend Developer) - Implements frontend features
+
 ## Setup Instructions
 
 1. Clone this repo
-2. Create branches: `develop`, `staging`, `master`
+2. Create branches: `develop`, `staging`, `main`
 3. Follow the training activity with your three GitHub accounts
 
 ## Branching Model
 - **develop**: Feature branch (everyone can merge here)
 - **staging**: Pre-production testing (only from develop)
-- **master**: Production-ready (only from staging)
+- **main**: Production-ready (only from staging)
 
 ## Activity Steps
 1. Each person makes changes to their assigned directory
